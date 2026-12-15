@@ -1,2 +1,2 @@
-# -vip-scrip-server-ringan
+#vip-scrip-server-ringan
 Online Lua Server
